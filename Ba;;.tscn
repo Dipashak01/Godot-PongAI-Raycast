@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://chggma1xt0fiu"]
+
+[ext_resource type="Script" uid="uid://cwg8qf6i6jhd" path="res://character_body_2d.gd" id="1_3maoi"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_80nbo"]
+
+[node name="Ball" type="CharacterBody2D" unique_id=1571992793]
+script = ExtResource("1_3maoi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2035773013]
+shape = SubResource("CircleShape2D_80nbo")
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=226052809]
+position = Vector2(1, 0.5263157)
+scale = Vector2(1.1111112, 1.0526316)
+polygon = PackedVector2Array(-1, -10, 2, -9, 4, -8, 6.2999997, -6.2, 7.1999993, -4.2999997, 8, -1, 8, 0, 7, 4, 5, 7, 2, 9, -0.9, 9, -2, 9, -5.4, 8, -8, 6, -9, 4, -10, 1, -10, 0, -10, -2, -9, -5, -7, -7, -4, -9)
